@@ -2,7 +2,7 @@
 
 ## Compiler compatibility
 
-Requires Kinmokusei v0.4.7 or newer. CI tests both v0.4.7 and v0.4.12.
+Requires Kinmokusei v0.4.7 or newer. CI tests v0.4.7, v0.4.12, and v0.4.15.
 
 Text parameters, results, and collections use `bstring` to preserve the previous
 byte-oriented behavior of Go strings. Scalar verified `string` arguments can still widen to
